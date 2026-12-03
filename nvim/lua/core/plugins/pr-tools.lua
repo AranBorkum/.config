@@ -1,6 +1,7 @@
 return {
 	"aranborkum/pr-tools.nvim",
 	dev = false,
+	branch = "fix-slack-link-formatting",
 	keys = {
 		{
 			"<leader>prl",

@@ -46,7 +46,9 @@ vim.keymap.set("n", "<leader>yp", function()
 end)
 
 vim.keymap.set("n", "<leader>Yp", function()
-	local file_path = vim.fn.expand("%")
+	local full_path = vim.fn.expand("%:p")
+	-- Return the path starting from the last "src/" segment, if present
+	local file_path = full_path:match(".*/(src/.*)$") or vim.fn.expand("%")
 	vim.fn.setreg("+", file_path)
 end)
 

@@ -27,6 +27,7 @@ vim.keymap.set("n", "<leader>vt", helpers.toggle_virtual_text, {})
 -- Git stuff
 vim.keymap.set("n", "<leader>gb", "<cmd>BlameToggle<cr>", {})
 vim.keymap.set("n", "<leader>wt", "<cmd>lua require('telescope').extensions.git_worktree.git_worktrees()<cr>", {})
+vim.keymap.set("n", "<leader>rh", "<cmd>Gitsigns reset_hunk<cr>", {})
 
 -- Asana
 vim.keymap.set("n", "<leader>ASS", "<cmd>AsanaUpdateTicket<cr>", {})

@@ -1,11 +1,11 @@
 ---@type ToolingConfig
 return {
-	formatters = { "sql-formatter" },
-	linters = { "sqlfluff" },
+	formatters = { "rubyfmt" },
+	linters = {},
 	debuggers = {},
 	lsp_servers = {
 		{
-			name = "sqls",
+			name = "ruby_lsp",
 			settings = {},
 		},
 	},

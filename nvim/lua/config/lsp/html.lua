@@ -6,7 +6,9 @@ return {
 	lsp_servers = {
 		{
 			name = "html",
-			settings = {},
+			settings = {
+				filetypes = { "html", "htmldjango" },
+			},
 		},
 	},
 }

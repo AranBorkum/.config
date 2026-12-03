@@ -8,12 +8,6 @@ M.is_python = function(path)
 	return exists(path .. "/pyproject.toml") or exists(path .. "/requirements.txt") or exists(path .. "/setup.py")
 end
 
-
-local is_python = function(path)
-	return exists(path .. "/pyproject.toml") or exists(path .. "/requirements.txt") or exists(path .. "/setup.py")
-end
-
-
 function M.toggle_virtual_text()
 	local current = vim.diagnostic.config().virtual_text
 	if current then
